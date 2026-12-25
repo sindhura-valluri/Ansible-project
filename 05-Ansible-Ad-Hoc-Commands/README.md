@@ -35,7 +35,7 @@ Ansible successfully executed the `touch devopsclass` command on the Target Node
 - `CHANGED` – The command made a change on the managed host.
 - `rc=0` – The command completed successfully.
 
-![alt text](<ChatGPT Image Dec 24, 2026, 01_18_10 PM.webp>)
+![alt text](Ad-hoc-command-file-creation.webp)
 
 ## Step 2: Verify the Command on the Target Node
 
@@ -54,7 +54,7 @@ ls -ltr
 
 Verified that the `devopsclass` file had been created.
 
-![alt text](<ChatGPT Image Dec 24, 2026, 01_18_17 PM.webp>)
+![alt text](List-verify-file.webp)
 
 ## Step 3: Practise Targeting Inventory Groups
 
@@ -81,7 +81,7 @@ ansible -i inventory webservers -m "shell" -a "df"
 
 This demonstrated how Ansible can execute commands on a specific group of managed hosts.
 
-![alt text](<ChatGPT Image Dec 24, 2026, 01_30_13 PM.webp>)
+![alt text](disk-space-ad-hoc.webp)
 
 ## Step 4: Troubleshoot a Command-not-found Error
 

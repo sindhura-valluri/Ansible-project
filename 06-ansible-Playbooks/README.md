@@ -34,7 +34,7 @@ Added the following YAML configuration:
         state: started
 ```
 
-![alt text](<ChatGPT Image Dec 24, 2026, 01_33_11 PM.webp>)
+![alt text](install-nginx-playbook.png)
 
 **Explanation:**
 
@@ -78,7 +78,7 @@ The playbook successfully executed against the Target Node.
 - `unreachable=0` – Ansible successfully connected to the host.
 - `failed=0` – No tasks failed.
 
-![alt text](<ChatGPT Image Dec 24, 2026, 01_33_17 PM.png>)
+![alt text](Playbook-execution.png)
 
 ## Step 4: Verify NGINX on the Target Node
 
@@ -98,7 +98,7 @@ Verified that NGINX was active and running.
 
 The output also showed that the service was enabled.
 
-![alt text](<ChatGPT Image Dec 24, 2026, 01_33_39 PM.webp>)
+![alt text](target-node-verify.png)
 
 ## Step 5: Verify NGINX Service Status
 
@@ -141,7 +141,7 @@ After verification, exited the Target Node SSH session to return to the Control 
 ```bash
 exit
 ```
-![alt text](<ChatGPT Image Dec 24, 2026, 01_33_58 PM.webp>)
+![alt text](status-nginx.png)
 
 ## Outcome
 
